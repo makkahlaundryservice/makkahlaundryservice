@@ -2517,3 +2517,86 @@ html[dir="rtl"] .header .nav.active {
         font-size: 16px !important;
     }
 }
+
+
+/* =========================================
+   FIXED FLOATING WHATSAPP & CALL BUTTONS
+   ========================================= */
+
+.whatsapp-btn,
+.call-btn {
+    position: fixed !important;
+
+    right: 16px !important;
+    left: auto !important;
+
+    width: 190px !important;
+    min-height: 58px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 10px !important;
+
+    padding: 14px 18px !important;
+
+    border: none !important;
+    border-radius: 50px !important;
+
+    color: #ffffff !important;
+
+    font-size: 16px !important;
+    font-weight: 700 !important;
+
+    text-decoration: none !important;
+
+    box-shadow: 0 5px 18px rgba(0,0,0,0.25) !important;
+
+    z-index: 999999 !important;
+
+    transform: none !important;
+}
+
+/* WhatsApp */
+.whatsapp-btn {
+    bottom: 20px !important;
+    background: #25D366 !important;
+}
+
+/* Call */
+.call-btn {
+    bottom: 90px !important;
+    background: #0877d1 !important;
+}
+
+/* Hover */
+.whatsapp-btn:hover,
+.call-btn:hover {
+    transform: translateY(-3px) !important;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .whatsapp-btn,
+    .call-btn {
+        right: 12px !important;
+        left: auto !important;
+
+        width: 175px !important;
+        min-height: 56px !important;
+
+        font-size: 15px !important;
+        padding: 12px 14px !important;
+    }
+
+    .whatsapp-btn {
+        bottom: 18px !important;
+    }
+
+    .call-btn {
+        bottom: 84px !important;
+    }
+}
+
